@@ -10,7 +10,7 @@ html[lang="de"] .en,html[lang="en"] .de{display:none!important}
 
 header.top{background:#fff;border-bottom:3px solid var(--orange)}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-.bar{display:flex;align-items:center;gap:20px;padding:14px 0;flex-wrap:wrap}
+.bar{display:flex;align-items:center;gap:20px;padding:14px 20px;flex-wrap:wrap}
 .bar img.logo{height:46px;width:auto;display:block}
 .bar nav{margin-left:auto;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 .bar nav a{text-decoration:none;font-weight:600;font-size:.95rem}
@@ -68,3 +68,7 @@ main.legal h3{margin-top:20px;font-size:1.05rem}
   .bar nav{margin-left:0}
   .card{padding:20px}
 }
+
+.info ol{padding-left:1.3em}
+.info code{background:#eef1f6;border-radius:4px;padding:1px 5px;font-size:.92em}
+.info .note{font-size:.9rem;color:var(--muted)}
