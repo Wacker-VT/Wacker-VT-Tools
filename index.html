@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wacker-VT Tools – Software für Veranstaltungstechnik</title>
+<meta name="description" content="Wacker-VT Countdown: Redezeit-Anzeige für Veranstaltungen, mit Companion-Modul. Kostenloser Download für Windows.">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap bar">
+  <a href="#top" aria-label="Wacker Veranstaltungstechnik"><img class="logo" src="logo.svg" alt="Wacker Veranstaltungstechnik"></a>
+  <nav>
+   <a href="#countdown">Countdown</a>
+   <a href="#kontakt"><span class="de">Kontakt</span><span class="en">Contact</span></a>
+   <span class="lang" role="group" aria-label="Sprache / Language">
+    <button type="button" data-l="de">DE</button><button type="button" data-l="en">EN</button>
+   </span>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+
+ <div class="hero">
+  <h1 class="de">Werkzeuge für die <em>Veranstaltungstechnik</em></h1>
+  <h1 class="en">Tools for <em>event technology</em></h1>
+  <p class="de">Programme aus der Praxis, entwickelt von einem Veranstaltungstechniker. Für Windows, per Netzwerk fernsteuerbar und mit Modulen für Bitfocus Companion.</p>
+  <p class="en">Programs from the field, built by an event technician. For Windows, remote-controllable over the network, with modules for Bitfocus Companion.</p>
+  <div class="btns">
+   <a class="btn" href="#countdown">Wacker-VT Countdown</a>
+  </div>
+ </div>
+
+ <!-- COUNTDOWN -->
+ <section class="tool" id="countdown">
+  <div class="card">
+   <h2>Wacker-VT Countdown</h2>
+   <p class="sub de">Redezeit-Anzeige für Vorträge, Podien und Veranstaltungen</p>
+   <p class="sub en">Speaker-time display for talks, panels and events</p>
+   <div class="cols">
+    <div>
+     <ul class="feat de">
+      <li>Countdown, Stoppuhr und Zielzeit (Uhrzeit)</li>
+      <li>Farbwechsel nach Restzeit, absolut oder in Prozent der eingestellten Zeit</li>
+      <li>Nachrichten an den Redner, dezent oder auffällig</li>
+      <li>Ausgabefenster ohne Logo für den zweiten Monitor oder Beamer, dazu Anzeige im Browser per Web-Oberfläche mit PIN</li>
+      <li>Aktionen nach Restzeit (zum Beispiel Ton oder Netzwerkbefehl)</li>
+      <li>Steuerung per TCP, UDP und OSC; Companion-Modul verfügbar</li>
+      <li>Oberfläche in Deutsch und Englisch</li>
+     </ul>
+     <ul class="feat en">
+      <li>Countdown, stopwatch and target time (time of day)</li>
+      <li>Colour changes by remaining time, absolute or as a percentage of the set time</li>
+      <li>Messages to the speaker, discreet or urgent</li>
+      <li>Logo-free output window for the second monitor or projector, plus a browser view via a PIN-protected web interface</li>
+      <li>Actions by remaining time (for example a sound or a network command)</li>
+      <li>Control via TCP, UDP and OSC; Companion module available</li>
+      <li>German and English interface</li>
+     </ul>
+     <div class="btns">
+      <a class="btn dl" href="https://github.com/Wacker-VT/wacker-vt-countdown/releases/latest/download/WVT-Countdown-portable.exe"><span class="de">Download</span><span class="en">Download</span></a>
+      <a class="btn alt" href="https://github.com/Wacker-VT/wacker-vt-countdown/releases/latest/download/WVT-Countdown-Handbuch.pdf"><span class="de">Handbuch (PDF)</span><span class="en">Manual (PDF)</span></a>
+      <a class="btn alt" href="https://github.com/Wacker-VT/companion-module-wackervt-countdown/releases/latest"><span class="de">Companion-Modul</span><span class="en">Companion module</span></a>
+     </div>
+     <p class="note links"><a href="https://github.com/Wacker-VT/wacker-vt-countdown/releases/latest/download/SHA256SUMS.txt"><span class="de">Prüfsumme (SHA-256)</span><span class="en">Checksum (SHA-256)</span></a> · <a href="https://github.com/Wacker-VT/wacker-vt-countdown/releases"><span class="de">Alle Versionen</span><span class="en">All versions</span></a> · <a href="https://github.com/Wacker-VT/wacker-vt-countdown"><span class="de">Quellcode</span><span class="en">Source code</span></a></p>
+     <p class="note de">Windows 10/11, keine Installation nötig. Kostenlos und quelloffen (MIT-Lizenz). Das Programm ist nicht signiert, daher zeigt Windows beim ersten Start gegebenenfalls „Der Computer wurde durch Windows geschützt“. Über „Weitere Informationen“ → „Trotzdem ausführen“ lässt es sich starten.</p>
+     <p class="note en">Windows 10/11, no installation required. Free and open source (MIT licence). The program is not signed, so Windows may show “Windows protected your PC” on first start. Choose “More info” → “Run anyway” to start it.</p>
+     <details class="inst de">
+      <summary>Companion-Modul installieren</summary>
+      <p>Das Modul ist noch nicht im offiziellen Modulverzeichnis von Companion enthalten und wird deshalb als Paket (<code>.tgz</code>) zum manuellen Import angeboten.</p>
+      <ol>
+       <li>Laden Sie die Datei <code>.tgz</code> über den Button „Companion-Modul“ herunter.</li>
+       <li>Öffnen Sie in Companion den Reiter <em>Modules</em> und wählen Sie <em>Import module package</em>. Wählen Sie die heruntergeladene Datei aus.</li>
+       <li>Legen Sie im Reiter <em>Connections</em> eine neue Verbindung mit dem Modul <em>Wacker-VT: Countdown Timer</em> an. Tragen Sie die IP-Adresse des Rechners ein, auf dem das Programm läuft, und den Port (TCP 61002).</li>
+      </ol>
+      <p class="note">Die Oberfläche des Moduls ist auf Englisch, wie bei Companion üblich.</p>
+     </details>
+     <details class="inst en">
+      <summary>Install the Companion module</summary>
+      <p>The module is not yet in Companion's official module list, so it is offered as a package (<code>.tgz</code>) for manual import.</p>
+      <ol>
+       <li>Download the <code>.tgz</code> file with the “Companion module” button.</li>
+       <li>In Companion, open the <em>Modules</em> tab and choose <em>Import module package</em>. Select the downloaded file.</li>
+       <li>In the <em>Connections</em> tab, add a new connection with the <em>Wacker-VT: Countdown Timer</em> module. Enter the IP address of the computer running the program and the port (TCP 61002).</li>
+      </ol>
+      <p class="note">The module's interface is in English, as is usual for Companion.</p>
+     </details>
+    </div>
+    <div class="shots">
+     <figure>
+      <img src="countdown-steuerung.png" width="1360" height="866" loading="lazy" alt="Steuerungsfenster des Wacker-VT Countdown mit Vorschau, Start-Tasten, Presets und Nachrichten">
+      <figcaption class="de">Steuerung mit Live-Vorschau</figcaption>
+      <figcaption class="en">Control window with live preview</figcaption>
+     </figure>
+     <figure>
+      <img src="countdown-ausgabe.png" width="1280" height="720" loading="lazy" alt="Ausgabe des Countdown: große Restzeit 03:20 in Orange mit der Nachricht Bitte zum Ende kommen">
+      <figcaption class="de">Ausgabe für den Redner</figcaption>
+      <figcaption class="en">Output for the speaker</figcaption>
+     </figure>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- HINWEISE -->
+ <section class="info" id="hinweise">
+  <div class="box" >
+   <h2 class="de">Hinweis zur Nutzung</h2>
+   <h2 class="en">Note on use</h2>
+   <div class="de">
+    <h3>Nutzung</h3>
+    <p>Die Programme sind kostenlos und befinden sich noch in der Entwicklung. Es wird für nichts garantiert, weder für Fehlerfreiheit noch für Verfügbarkeit oder Eignung für einen bestimmten Zweck. Die Nutzung erfolgt auf eigene Verantwortung.</p>
+   </div>
+   <div class="en">
+    <h3>Use</h3>
+    <p>The programs are free and still in development. No guarantee is given for anything, neither for freedom from errors, nor for availability or fitness for a particular purpose. Use is at your own risk.</p>
+   </div>
+  </div>
+
+  <div class="box" id="kontakt">
+   <h2 class="de">Kontakt</h2>
+   <h2 class="en">Contact</h2>
+   <p class="de">Fragen, Fehler oder Wünsche? Schreiben Sie mir: <a href="mailto:stefan@wacker-vt.de">stefan@wacker-vt.de</a></p>
+   <p class="en">Questions, bugs or feature requests? Write to me: <a href="mailto:stefan@wacker-vt.de">stefan@wacker-vt.de</a></p>
+  </div>
+ </section>
+
+</div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>© <span id="y">2026</span> Wacker Veranstaltungstechnik · Stefan Wacker</div>
+  <div>
+   <a href="impressum.html">Impressum</a> · <a href="datenschutz.html"><span class="de">Datenschutz</span><span class="en">Privacy (German)</span></a>
+  </div>
+ </div>
+</footer>
+
+<script>
+(function(){
+  var html=document.documentElement, KEY='wvt-lang';
+  function set(l){
+    html.setAttribute('lang',l);
+    try{localStorage.setItem(KEY,l)}catch(e){}
+    var t={de:'Wacker-VT Tools – Software für Veranstaltungstechnik',en:'Wacker-VT Tools – software for event technology'};
+    document.title=t[l];
+  }
+  var l=null;
+  try{l=localStorage.getItem(KEY)}catch(e){}
+  if(l!=='de'&&l!=='en'){l=((navigator.language||'de').toLowerCase().indexOf('de')===0)?'de':'en'}
+  set(l);
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-l'))})});
+  var y=document.getElementById('y'); if(y)y.textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
