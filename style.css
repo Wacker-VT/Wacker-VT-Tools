@@ -81,3 +81,5 @@ details.inst p{margin:8px 0}
 .card code{background:#eef1f6;border-radius:4px;padding:1px 5px;font-size:.92em}
 
 .note.links a{font-weight:600}
+
+a[href^="mailto:"]{white-space:nowrap}
