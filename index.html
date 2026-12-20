@@ -24,6 +24,7 @@
   <a href="#top" aria-label="Wacker Veranstaltungstechnik"><img class="logo" src="logo.svg" alt="Wacker Veranstaltungstechnik"></a>
   <nav>
    <a href="#countdown">Countdown</a>
+   <a href="#jingleplayer">Jingle Player</a>
    <a href="#kontakt"><span class="de">Kontakt</span><span class="en">Contact</span></a>
    <span class="lang" role="group" aria-label="Sprache / Language">
     <button type="button" data-l="de">DE</button><button type="button" data-l="en">EN</button>
@@ -42,6 +43,7 @@
   <p class="en">Programs from the field, built by an event technician. For Windows, remote-controllable over the network, with modules for Bitfocus Companion.</p>
   <div class="btns">
    <a class="btn" href="#countdown">Wacker-VT Countdown</a>
+   <a class="btn" href="#jingleplayer">Wacker-VT Jingle Player</a>
   </div>
  </div>
 
@@ -116,6 +118,73 @@
   </div>
  </section>
 
+ <!-- JINGLE PLAYER -->
+ <section class="tool" id="jingleplayer">
+  <div class="card">
+   <h2>Wacker-VT Jingle Player</h2>
+   <p class="sub de">Jingles, Effekte und Hintergrundmusik für Veranstaltungen</p>
+   <p class="sub en">Jingles, effects and background music for events</p>
+   <div class="cols">
+    <div>
+     <ul class="feat de">
+      <li>Tastenfeld mit Bänken für Jingles und Effekte, mit Farben, Gruppen, Ausblenden, Wiederholen sowie Start- und Endpunkt je Taste</li>
+      <li>Listen-Player für Hintergrundmusik mit Playlists und Überblendung</li>
+      <li>Ducking: Die Musik wird beim Abspielen eines Jingles automatisch abgesenkt</li>
+      <li>Mehrere Ausgänge über Windows-Audiogeräte und ASIO, Vorhören auf einem eigenen Ausgang</li>
+      <li>Bedienung am Rechner, per Tastenkürzel und im Browser, auch per Tablet mit Touch-Oberfläche</li>
+      <li>Steuerung per TCP, UDP und OSC; Companion-Modul verfügbar</li>
+      <li>Formate MP3, WAV, FLAC, OGG und M4A</li>
+     </ul>
+     <ul class="feat en">
+      <li>Button grid with banks for jingles and effects, with colours, groups, fade-out, looping and start and end points per button</li>
+      <li>Playlist player for background music with playlists and crossfades</li>
+      <li>Ducking: the music is lowered automatically while a jingle plays</li>
+      <li>Multiple outputs via Windows audio devices and ASIO, preview on a separate output</li>
+      <li>Operation on the computer, by hotkeys and in the browser, including a touch interface for tablets</li>
+      <li>Control via TCP, UDP and OSC; Companion module available</li>
+      <li>Formats MP3, WAV, FLAC, OGG and M4A</li>
+     </ul>
+     <div class="btns">
+      <a class="btn dl" href="https://github.com/Wacker-VT/wacker-vt-jingle-player/releases/latest/download/WVT-Jingle-Player-portable.exe"><span class="de">Download</span><span class="en">Download</span></a>
+      <a class="btn alt" href="https://github.com/Wacker-VT/wacker-vt-jingle-player/releases/latest/download/WVT-Jingle-Player-Handbuch.pdf"><span class="de">Handbuch (PDF)</span><span class="en">Manual (PDF)</span></a>
+      <a class="btn alt" href="https://github.com/Wacker-VT/companion-module-wackervt-jingleplayer/releases/latest/download/companion-module-wackervt-jingleplayer.tgz"><span class="de">Companion-Modul</span><span class="en">Companion module</span></a>
+     </div>
+     <p class="note links"><a href="https://github.com/Wacker-VT/wacker-vt-jingle-player/releases/latest/download/SHA256SUMS.txt"><span class="de">Prüfsumme (SHA-256)</span><span class="en">Checksum (SHA-256)</span></a> · <a href="https://github.com/Wacker-VT/wacker-vt-jingle-player/releases"><span class="de">Alle Versionen</span><span class="en">All versions</span></a> · <a href="https://github.com/Wacker-VT/wacker-vt-jingle-player"><span class="de">Quellcode</span><span class="en">Source code</span></a></p>
+     <p class="note de">Windows 10/11, keine Installation nötig. Kostenlos und quelloffen (GPLv3). Das Programm ist nicht signiert, daher zeigt Windows beim ersten Start gegebenenfalls „Der Computer wurde durch Windows geschützt“. Über „Weitere Informationen“ → „Trotzdem ausführen“ lässt es sich starten.</p>
+     <p class="note en">Windows 10/11, no installation required. Free and open source (GPLv3). The program is not signed, so Windows may show “Windows protected your PC” on first start. Choose “More info” → “Run anyway” to start it.</p>
+     <p class="note">ASIO is a registered trademark of Steinberg Media Technologies GmbH.</p>
+     <details class="inst de">
+      <summary>Companion-Modul installieren</summary>
+      <p>Das Modul ist noch nicht im offiziellen Modulverzeichnis von Companion enthalten und wird deshalb als Paket (<code>.tgz</code>) zum manuellen Import angeboten.</p>
+      <ol>
+       <li>Laden Sie die Datei <code>.tgz</code> über den Button „Companion-Modul“ herunter.</li>
+       <li>Öffnen Sie in Companion den Reiter <em>Modules</em> und wählen Sie <em>Import module package</em>. Wählen Sie die heruntergeladene Datei aus.</li>
+       <li>Legen Sie im Reiter <em>Connections</em> eine neue Verbindung mit dem Modul <em>Wacker-VT: Jingle Player</em> an. Tragen Sie die IP-Adresse des Rechners ein, auf dem das Programm läuft, und den Port (TCP 61012).</li>
+      </ol>
+      <p class="note">Die Oberfläche des Moduls ist auf Englisch, wie bei Companion üblich.</p>
+     </details>
+     <details class="inst en">
+      <summary>Install the Companion module</summary>
+      <p>The module is not yet in Companion's official module list, so it is offered as a package (<code>.tgz</code>) for manual import.</p>
+      <ol>
+       <li>Download the <code>.tgz</code> file with the “Companion module” button.</li>
+       <li>In Companion, open the <em>Modules</em> tab and choose <em>Import module package</em>. Select the downloaded file.</li>
+       <li>In the <em>Connections</em> tab, add a new connection with the <em>Wacker-VT: Jingle Player</em> module. Enter the IP address of the computer running the program and the port (TCP 61012).</li>
+      </ol>
+      <p class="note">The module's interface is in English, as is usual for Companion.</p>
+     </details>
+    </div>
+    <div class="shots">
+     <figure>
+      <img src="jingleplayer-bank.png" width="1360" height="400" loading="lazy" alt="Hauptansicht des Wacker-VT Jingle Player mit Tastenfeld, Master-Regler, Stop-all- und Panic-Taste">
+      <figcaption class="de">Tastenfeld mit Bänken und Playlist</figcaption>
+      <figcaption class="en">Button grid with banks and playlist</figcaption>
+     </figure>
+    </div>
+   </div>
+  </div>
+ </section>
+
  <!-- HINWEISE -->
  <section class="info" id="hinweise">
   <div class="box" >
@@ -123,11 +192,19 @@
    <h2 class="en">Note on use</h2>
    <div class="de">
     <h3>Nutzung</h3>
-    <p>Die Programme werden kostenlos bereitgestellt und befinden sich in Entwicklung. Sie sind nicht für sicherheitskritische Anwendungen bestimmt und sollten vor jedem Einsatz getestet werden. Für Schäden hafte ich nur bei Vorsatz und grober Fahrlässigkeit sowie bei Verletzung von Leben, Körper oder Gesundheit und soweit zwingende gesetzliche Vorschriften etwas anderes vorsehen. Im Übrigen ist die Haftung ausgeschlossen. Es gilt die MIT-Lizenz.</p>
+    <p>Die Programme werden kostenlos bereitgestellt und befinden sich in Entwicklung. Sie sind nicht für sicherheitskritische Anwendungen bestimmt und sollten vor jedem Einsatz getestet werden. Für Schäden hafte ich nur bei Vorsatz und grober Fahrlässigkeit sowie bei Verletzung von Leben, Körper oder Gesundheit und soweit zwingende gesetzliche Vorschriften etwas anderes vorsehen. Im Übrigen ist die Haftung ausgeschlossen. Es gelten die Lizenzen der einzelnen Programme (MIT bzw. GPLv3, siehe Quellcode).</p>
    </div>
    <div class="en">
     <h3>Use</h3>
-    <p>The programs are provided free of charge and are under development. They are not intended for safety-critical applications and should be tested before each use. I am liable for damages only in cases of intent and gross negligence, for injury to life, body or health, and where mandatory statutory provisions provide otherwise. Any other liability is excluded. The MIT licence applies.</p>
+    <p>The programs are provided free of charge and are under development. They are not intended for safety-critical applications and should be tested before each use. I am liable for damages only in cases of intent and gross negligence, for injury to life, body or health, and where mandatory statutory provisions provide otherwise. Any other liability is excluded. The licences of the individual programs apply (MIT or GPLv3, see source code).</p>
+   </div>
+   <div class="de">
+    <h3>Marken und Inhalte</h3>
+    <p>ASIO ist eine eingetragene Marke der Steinberg Media Technologies GmbH. Für die mit den Programmen abgespielten Inhalte, zum Beispiel Musik und Jingles, sind die Nutzer selbst verantwortlich, auch für Urheber- und Verwertungsrechte (zum Beispiel GEMA).</p>
+   </div>
+   <div class="en">
+    <h3>Trademarks and content</h3>
+    <p>ASIO is a registered trademark of Steinberg Media Technologies GmbH. Users are responsible for the content played with the programs, such as music and jingles, including copyright and licensing rights.</p>
    </div>
   </div>
 
