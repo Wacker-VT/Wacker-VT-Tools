@@ -84,6 +84,5 @@ details.inst p{margin:8px 0}
 
 a[href^="mailto:"]{white-space:nowrap}
 
-.film{margin:18px 0 26px}
 .film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;border:1px solid #d7dee6;background:#eef2f6}
 .film figcaption{font-size:.85rem;color:var(--muted);margin-top:5px}
