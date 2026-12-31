@@ -75,12 +75,12 @@
      </ul>
      <div class="btns">
       <a class="btn dl" href="https://github.com/Wacker-VT/wacker-vt-countdown/releases/latest">Download<span class="tag" data-repo="wacker-vt-countdown"></span></a>
-      <a class="btn alt" href="https://github.com/Wacker-VT/wacker-vt-countdown/releases/latest"><span class="de">Handbuch (PDF)</span><span class="en">Manual (PDF)</span></a>
+      <a class="btn alt" data-pdf="wacker-vt-countdown" href="https://github.com/Wacker-VT/wacker-vt-countdown/releases/latest"><span class="de">Handbuch (PDF)</span><span class="en">Manual (PDF)</span></a>
       <a class="btn alt" href="https://github.com/Wacker-VT/companion-module-wackervt-countdown/releases/latest"><span class="de">Companion-Modul</span><span class="en">Companion module</span></a>
      </div>
      <p class="note links"><a href="https://github.com/Wacker-VT/wacker-vt-countdown/releases/latest/download/SHA256SUMS.txt"><span class="de">Prüfsumme (SHA-256)</span><span class="en">Checksum (SHA-256)</span></a> · <a href="https://github.com/Wacker-VT/wacker-vt-countdown/releases"><span class="de">Alle Versionen</span><span class="en">All versions</span></a> · <a href="https://github.com/Wacker-VT/wacker-vt-countdown"><span class="de">Quellcode</span><span class="en">Source code</span></a></p>
-     <p class="note de">„Download“ und „Handbuch“ öffnen die Seite der neuesten Version bei GitHub. Dort liegen unter „Assets“ das Programm (<code>.exe</code>) und das Handbuch (<code>.pdf</code>). Windows 10/11, keine Installation nötig. Kostenlos und quelloffen (MIT-Lizenz). Das Programm ist nicht signiert, daher zeigt Windows beim ersten Start gegebenenfalls „Der Computer wurde durch Windows geschützt“. Über „Weitere Informationen“ → „Trotzdem ausführen“ lässt es sich starten.</p>
-     <p class="note en">“Download” and “Manual” open the latest release on GitHub. The program (<code>.exe</code>) and the manual (<code>.pdf</code>, in German) are listed there under “Assets”. Windows 10/11, no installation required. Free and open source (MIT licence). The program is not signed, so Windows may show “Windows protected your PC” on first start. Choose “More info” → “Run anyway” to start it.</p>
+     <p class="note de">Windows 10/11, keine Installation nötig. Kostenlos und quelloffen (MIT-Lizenz). Das Programm ist nicht signiert, daher zeigt Windows beim ersten Start gegebenenfalls „Der Computer wurde durch Windows geschützt“. Über „Weitere Informationen“ → „Trotzdem ausführen“ lässt es sich starten.</p>
+     <p class="note en">Windows 10/11, no installation required. Free and open source (MIT licence). The program is not signed, so Windows may show “Windows protected your PC” on first start. Choose “More info” → “Run anyway” to start it.</p>
      <details class="inst de">
       <summary>Companion-Modul installieren</summary>
       <p>Das Modul ist noch nicht im offiziellen Modulverzeichnis von Companion enthalten und wird deshalb als Paket (<code>.tgz</code>) zum manuellen Import angeboten.</p>
@@ -156,12 +156,12 @@
      </ul>
      <div class="btns">
       <a class="btn dl" href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/releases/latest">Download<span class="tag" data-repo="Wacker-VT-Jingleplayer"></span></a>
-      <a class="btn alt" href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/releases/latest"><span class="de">Handbuch (PDF)</span><span class="en">Manual (PDF)</span></a>
+      <a class="btn alt" data-pdf="Wacker-VT-Jingleplayer" href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/releases/latest"><span class="de">Handbuch (PDF)</span><span class="en">Manual (PDF)</span></a>
       <a class="btn alt" href="https://github.com/Wacker-VT/companion-module-wackervt-jingleplayer/releases/latest"><span class="de">Companion-Modul</span><span class="en">Companion module</span></a>
      </div>
      <p class="note links"><a href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/releases/latest/download/SHA256SUMS.txt"><span class="de">Prüfsumme (SHA-256)</span><span class="en">Checksum (SHA-256)</span></a> · <a href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/releases"><span class="de">Alle Versionen</span><span class="en">All versions</span></a> · <a href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer"><span class="de">Quellcode</span><span class="en">Source code</span></a></p>
-     <p class="note de">„Download“ und „Handbuch“ öffnen die Seite der neuesten Version bei GitHub. Dort liegen unter „Assets“ das Programm (<code>.exe</code>) und das Handbuch (<code>.pdf</code>). Windows 10/11, keine Installation nötig. Kostenlos und quelloffen (GPLv3). Das Programm ist nicht signiert, daher zeigt Windows beim ersten Start gegebenenfalls „Der Computer wurde durch Windows geschützt“. Über „Weitere Informationen“ → „Trotzdem ausführen“ lässt es sich starten.</p>
-     <p class="note en">“Download” and “Manual” open the latest release on GitHub. The program (<code>.exe</code>) and the manual (<code>.pdf</code>, in German) are listed there under “Assets”. Windows 10/11, no installation required. Free and open source (GPLv3). The program is not signed, so Windows may show “Windows protected your PC” on first start. Choose “More info” → “Run anyway” to start it.</p>
+     <p class="note de">Windows 10/11, keine Installation nötig. Kostenlos und quelloffen (GPLv3). Das Programm ist nicht signiert, daher zeigt Windows beim ersten Start gegebenenfalls „Der Computer wurde durch Windows geschützt“. Über „Weitere Informationen“ → „Trotzdem ausführen“ lässt es sich starten.</p>
+     <p class="note en">Windows 10/11, no installation required. Free and open source (GPLv3). The program is not signed, so Windows may show “Windows protected your PC” on first start. Choose “More info” → “Run anyway” to start it.</p>
      <p class="note">ASIO is a registered trademark of Steinberg Media Technologies GmbH.</p>
      <details class="inst de">
       <summary>Companion-Modul installieren</summary>
@@ -252,11 +252,21 @@
   if(l!=='de'&&l!=='en'){l=((navigator.language||'de').toLowerCase().indexOf('de')===0)?'de':'en'}
   set(l);
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-l'))})});
-  /* Aktuelle Version bei GitHub abfragen; ohne Antwort bleibt der Knopf einfach ohne Nummer */
+  /* Aktuelle Version bei GitHub abfragen; ohne Antwort bleibt der Knopf ohne Nummer und öffnet die Release-Seite */
   if(window.fetch)document.querySelectorAll('.tag[data-repo]').forEach(function(e){
     fetch('https://api.github.com/repos/Wacker-VT/'+e.getAttribute('data-repo')+'/releases/latest',{credentials:'omit',referrerPolicy:'no-referrer'})
       .then(function(r){return r.ok?r.json():null})
-      .then(function(d){if(d&&/^v?\d+(\.\d+)+$/.test(d.tag_name))e.textContent=' '+d.tag_name})
+      .then(function(d){
+        if(!d||!/^v?\d+(\.\d+)+$/.test(d.tag_name))return;
+        e.textContent=' '+d.tag_name;
+        /* Direkt auf die Datei verweisen; fehlt sie oder ist sie nicht eindeutig, bleibt die Release-Seite */
+        function direkt(a,end){
+          var f=(d.assets||[]).filter(function(x){return x.name.toLowerCase().slice(-4)===end&&x.browser_download_url.indexOf('https://github.com/Wacker-VT/')===0});
+          if(a&&f.length===1)a.href=f[0].browser_download_url;
+        }
+        direkt(e.parentNode,'.exe');
+        direkt(document.querySelector('[data-pdf="'+e.getAttribute('data-repo')+'"]'),'.pdf');
+      })
       .catch(function(){});
   });
   var y=document.getElementById('y'); if(y)y.textContent=new Date().getFullYear();
