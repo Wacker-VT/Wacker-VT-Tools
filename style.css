@@ -87,3 +87,9 @@ a[href^="mailto:"]{white-space:nowrap}
 .film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;border:1px solid #d7dee6;background:#eef2f6}
 .film figcaption{font-size:.85rem;color:var(--muted);margin-top:5px}
 .btn .tag{font-weight:600}
+
+/* Jingle Player: Kapitel Windows und Raspberry Pi */
+.chap{margin-top:28px;padding-top:24px;border-top:1px solid var(--line);scroll-margin-top:16px}
+.chap h3{margin:0 0 4px;font-size:1.35rem;color:var(--navy)}
+.jump{display:flex;gap:8px 22px;flex-wrap:wrap;margin:0;font-weight:600}
+#jingleplayer-windows{margin-top:16px}

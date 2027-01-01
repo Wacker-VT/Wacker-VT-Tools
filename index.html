@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wacker-VT Tools – Software für Veranstaltungstechnik</title>
-<meta name="description" content="Wacker-VT Countdown: Redezeit-Anzeige für Veranstaltungen, mit Companion-Modul. Kostenloser Download für Windows.">
+<meta name="description" content="Kostenlose Programme für Veranstaltungen: Redezeit-Anzeige Wacker-VT Countdown für Windows und Wacker-VT Jingle Player für Windows und Raspberry Pi, mit Companion-Modulen.">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -15,7 +15,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -39,8 +39,8 @@
  <div class="hero">
   <h1 class="de">Werkzeuge für die <em>Veranstaltungstechnik</em></h1>
   <h1 class="en">Tools for <em>events</em></h1>
-  <p class="de">Programme aus der Praxis, entwickelt von einem Veranstaltungstechniker. Für Windows, per Netzwerk fernsteuerbar und mit Modulen für Bitfocus Companion.</p>
-  <p class="en">Programs from the field, built by an event technician. For Windows, remote-controllable over the network, with modules for Bitfocus Companion.</p>
+  <p class="de">Programme aus der Praxis, entwickelt von einem Veranstaltungstechniker. Für Windows, der Jingle Player auch für Raspberry Pi. Per Netzwerk fernsteuerbar und mit Modulen für Bitfocus Companion.</p>
+  <p class="en">Programs from the field, built by an event technician. For Windows, with the Jingle Player also available for Raspberry Pi. Remote-controllable over the network, with modules for Bitfocus Companion.</p>
   <div class="btns">
    <a class="btn" href="#countdown">Wacker-VT Countdown</a>
    <a class="btn" href="#jingleplayer">Wacker-VT Jingle Player</a>
@@ -134,12 +134,19 @@
    <h2>Wacker-VT Jingle Player</h2>
    <p class="sub de">Jingles, Effekte und Hintergrundmusik für Veranstaltungen</p>
    <p class="sub en">Jingles, effects and background music for events</p>
+   <p class="jump"><a href="#jingleplayer-windows"><span class="de">Für Windows</span><span class="en">For Windows</span></a><a href="#jingleplayer-pi"><span class="de">Für Raspberry Pi</span><span class="en">For Raspberry Pi</span></a></p>
+   <div class="chap" id="jingleplayer-windows">
+    <h3 class="de">Für Windows</h3>
+    <h3 class="en">For Windows</h3>
+    <p class="sub de">Das Programm für den PC, ohne Installation</p>
+    <p class="sub en">The program for your PC, no installation required</p>
    <div class="cols">
     <div>
      <ul class="feat de">
       <li>Tastenfeld mit Bänken für Jingles und Effekte, mit Farben, Gruppen, Ausblenden, Wiederholen sowie Start- und Endpunkt je Taste</li>
-      <li>Listen-Player für Hintergrundmusik mit Playlists und Überblendung</li>
+      <li>Playlists für Hintergrundmusik mit Überblendung</li>
       <li>Ducking: Die Musik wird beim Abspielen eines Jingles automatisch abgesenkt</li>
+      <li>Lautstärke in dB, Regler mit dem Verlauf eines Mischpult-Faders</li>
       <li>Mehrere Ausgänge über Windows-Audiogeräte und ASIO, Vorhören auf einem eigenen Ausgang</li>
       <li>Bedienung am Rechner, per Tastenkürzel und im Browser, auch per Tablet mit Touch-Oberfläche</li>
       <li>Steuerung per TCP, UDP und OSC; Companion-Modul verfügbar</li>
@@ -147,15 +154,16 @@
      </ul>
      <ul class="feat en">
       <li>Button grid with banks for jingles and effects, with colours, groups, fade-out, looping and start and end points per button</li>
-      <li>Playlist player for background music with playlists and crossfades</li>
+      <li>Playlists for background music with crossfades</li>
       <li>Ducking: the music is lowered automatically while a jingle plays</li>
+      <li>Volume in dB, with sliders that respond like mixing console faders</li>
       <li>Multiple outputs via Windows audio devices and ASIO, preview on a separate output</li>
       <li>Operation on the computer, by hotkeys and in the browser, including a touch interface for tablets</li>
       <li>Control via TCP, UDP and OSC; Companion module available</li>
       <li>Formats MP3, WAV, FLAC, OGG and M4A</li>
      </ul>
      <div class="btns">
-      <a class="btn dl" href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/releases/latest">Download<span class="tag" data-repo="Wacker-VT-Jingleplayer"></span></a>
+      <a class="btn dl" href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/releases/latest"><span class="de">Download für Windows</span><span class="en">Download for Windows</span><span class="tag" data-repo="Wacker-VT-Jingleplayer"></span></a>
       <a class="btn alt" data-pdf="Wacker-VT-Jingleplayer" href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/releases/latest"><span class="de">Handbuch (PDF)</span><span class="en">Manual (PDF)</span></a>
       <a class="btn alt" href="https://github.com/Wacker-VT/companion-module-wackervt-jingleplayer/releases/latest"><span class="de">Companion-Modul</span><span class="en">Companion module</span></a>
      </div>
@@ -169,7 +177,7 @@
       <ol>
        <li>Der Button „Companion-Modul“ öffnet die Seite der neuesten Version bei GitHub. Laden Sie dort unter „Assets“ die Datei <code>.tgz</code> herunter.</li>
        <li>Öffnen Sie in Companion den Reiter <em>Modules</em> und wählen Sie <em>Import module package</em>. Wählen Sie die heruntergeladene Datei aus.</li>
-       <li>Legen Sie im Reiter <em>Connections</em> eine neue Verbindung mit dem Modul <em>Wacker-VT: Jingle Player</em> an. Tragen Sie die IP-Adresse des Rechners ein, auf dem das Programm läuft, und den Port (TCP 61012).</li>
+       <li>Legen Sie im Reiter <em>Connections</em> eine neue Verbindung mit dem Modul <em>Wacker-VT: Jingle Player</em> an. Tragen Sie die IP-Adresse des Rechners oder Raspberry Pi ein, auf dem der Player läuft, und den Port (TCP 61012).</li>
       </ol>
       <p class="note">Die Oberfläche des Moduls ist auf Englisch, wie bei Companion üblich.</p>
      </details>
@@ -179,14 +187,14 @@
       <ol>
        <li>The “Companion module” button opens the latest release on GitHub. Download the <code>.tgz</code> file there under “Assets”.</li>
        <li>In Companion, open the <em>Modules</em> tab and choose <em>Import module package</em>. Select the downloaded file.</li>
-       <li>In the <em>Connections</em> tab, add a new connection with the <em>Wacker-VT: Jingle Player</em> module. Enter the IP address of the computer running the program and the port (TCP 61012).</li>
+       <li>In the <em>Connections</em> tab, add a new connection with the <em>Wacker-VT: Jingle Player</em> module. Enter the IP address of the computer or Raspberry Pi running the player and the port (TCP 61012).</li>
       </ol>
       <p class="note">The module's interface is in English, as is usual for Companion.</p>
      </details>
     </div>
     <div class="shots">
      <figure>
-      <img src="jingleplayer-player.png" width="1600" height="950" loading="lazy" alt="Wacker-VT Jingle Player: farbiges Tastenfeld mit zwei laufenden Jingles, rechts die Playlist, deren Musik gerade abgesenkt ist">
+      <img src="jingleplayer-player.png" width="1600" height="950" loading="lazy" alt="Wacker-VT Jingle Player: farbiges Tastenfeld mit zwei laufenden Jingles, rechts die Playlist, Lautstärke in dB">
       <figcaption class="de">Tastenfeld mit laufenden Jingles, rechts die Playlist</figcaption>
       <figcaption class="en">Button grid with jingles playing, playlist on the right</figcaption>
      </figure>
@@ -195,6 +203,57 @@
       <figcaption class="de">Tasten-Editor mit Wellenform, Start, Ende und Loop-Bereich</figcaption>
       <figcaption class="en">Button editor with waveform, start, end and loop region</figcaption>
      </figure>
+    </div>
+   </div>
+   </div>
+   <div class="chap" id="jingleplayer-pi">
+    <h3 class="de">Für Raspberry Pi</h3>
+    <h3 class="en">For Raspberry Pi</h3>
+    <p class="sub de">Der Jingle Player als festes Abspielgerät, ohne Bildschirm und Tastatur</p>
+    <p class="sub en">The Jingle Player as a dedicated playback device, no screen or keyboard needed</p>
+    <div class="cols">
+     <div>
+      <ul class="feat de">
+       <li>Startet beim Einschalten von selbst</li>
+       <li>Bedienung im Browser von PC, Tablet oder Handy; auch die Audiodateien werden dort hochgeladen</li>
+       <li>Elgato Stream Deck direkt am USB-Anschluss, ohne zusätzlichen Rechner: Modell mit 32 Tasten und Stream Deck +</li>
+       <li>Ton über USB-Soundkarte, Kopfhörerbuchse oder HDMI</li>
+       <li>Vorhören im Browser, am Ausgang des Raspberry Pi oder über eine zweite Soundkarte</li>
+       <li>IP-Adresse, Updates und Herunterfahren direkt in der Oberfläche</li>
+       <li>Sicherungen lassen sich aus der Windows-Version übernehmen</li>
+       <li>Steuerung per TCP, UDP, OSC und Companion wie unter Windows</li>
+      </ul>
+      <ul class="feat en">
+       <li>Starts automatically when powered on</li>
+       <li>Operated in the browser on a PC, tablet or phone; audio files are uploaded there too</li>
+       <li>Elgato Stream Deck connected directly via USB, no extra computer needed: 32-key model and Stream Deck +</li>
+       <li>Audio via USB sound card, headphone jack or HDMI</li>
+       <li>Preview in the browser, on the Raspberry Pi output or through a second sound card</li>
+       <li>IP address, updates and shutdown right in the interface</li>
+       <li>Backups from the Windows version can be loaded</li>
+       <li>Control via TCP, UDP, OSC and Companion, just like on Windows</li>
+      </ul>
+      <div class="btns">
+       <a class="btn dl de" href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/blob/main/docs/RASPBERRY-PI.md">Installationsanleitung</a>
+       <a class="btn dl en" href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/blob/main/docs/RASPBERRY-PI.en.md">Installation guide</a>
+      </div>
+      <p class="note links"><a data-zip="Wacker-VT-Jingleplayer" href="https://github.com/Wacker-VT/Wacker-VT-Jingleplayer/releases/latest"><span class="de">Update-Datei (ZIP)</span><span class="en">Update file (ZIP)</span></a></p>
+      <p class="note de">Benötigt werden ein Raspberry Pi 4 mit mindestens 2 GB Arbeitsspeicher, Raspberry Pi OS Lite (64 Bit), eine Speicherkarte und für die Installation Internet. Die Installation läuft über eine einzige Befehlszeile. Die Update-Datei brauchen Sie nur, wenn der Raspberry Pi für ein Update kein Internet hat.</p>
+      <p class="note en">You need a Raspberry Pi 4 with at least 2 GB of RAM, Raspberry Pi OS Lite (64-bit), a memory card and internet access for the installation. Installation takes a single command. You only need the update file if the Raspberry Pi has no internet access when updating.</p>
+      <p class="note">Raspberry Pi is a trademark of Raspberry Pi Ltd.</p>
+     </div>
+     <div class="shots">
+      <figure>
+       <img src="jingleplayer-streamdeck.png" width="920" height="472" loading="lazy" alt="Tastenbelegung auf einem Stream Deck mit 32 Tasten: farbige Jingle-Tasten mit Restzeit, unten Blättern, Stop all und Panic">
+       <figcaption class="de">Belegung auf einem Stream Deck mit 32 Tasten</figcaption>
+       <figcaption class="en">Layout on a 32-key Stream Deck</figcaption>
+      </figure>
+      <figure>
+       <img src="jingleplayer-pi-system.png" width="806" height="1198" loading="lazy" alt="Reiter System: Zustand des Raspberry Pi mit Soundkarte, Stream Deck, Temperatur und freiem Speicher sowie Netzwerkdaten">
+       <figcaption class="de">Zustand und Netzwerk auf einen Blick</figcaption>
+       <figcaption class="en">Status and network at a glance</figcaption>
+      </figure>
+     </div>
     </div>
    </div>
   </div>
@@ -215,11 +274,11 @@
    </div>
    <div class="de">
     <h3>Marken und Inhalte</h3>
-    <p>ASIO ist eine eingetragene Marke der Steinberg Media Technologies GmbH. Für die mit den Programmen abgespielten Inhalte, zum Beispiel Musik und Jingles, sind die Nutzer selbst verantwortlich, auch für Urheber- und Verwertungsrechte (zum Beispiel GEMA).</p>
+    <p>ASIO ist eine eingetragene Marke der Steinberg Media Technologies GmbH. Raspberry Pi ist eine Marke von Raspberry Pi Ltd. Elgato und Stream Deck sind Marken ihrer jeweiligen Inhaber. Die Programme sind keine Produkte dieser Firmen und werden nicht von ihnen unterstützt. Für die mit den Programmen abgespielten Inhalte, zum Beispiel Musik und Jingles, sind die Nutzer selbst verantwortlich, auch für Urheber- und Verwertungsrechte (zum Beispiel GEMA).</p>
    </div>
    <div class="en">
     <h3>Trademarks and content</h3>
-    <p>ASIO is a registered trademark of Steinberg Media Technologies GmbH. Users are responsible for the content played with the programs, such as music and jingles, including copyright and licensing rights.</p>
+    <p>ASIO is a registered trademark of Steinberg Media Technologies GmbH. Raspberry Pi is a trademark of Raspberry Pi Ltd. Elgato and Stream Deck are trademarks of their respective owners. The programs are not products of these companies and are not endorsed by them. Users are responsible for the content played with the programs, such as music and jingles, including copyright and licensing rights.</p>
    </div>
   </div>
 
@@ -271,6 +330,7 @@
         }
         direkt(e.parentNode,'.exe');
         direkt(document.querySelector('[data-pdf="'+e.getAttribute('data-repo')+'"]'),'.pdf');
+        direkt(document.querySelector('[data-zip="'+e.getAttribute('data-repo')+'"]'),'.zip');
       })
       .catch(function(){});
   });
